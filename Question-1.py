@@ -1,7 +1,10 @@
-import os
-os.environ["OPENBLAS_NUM_THREADS"]="1"
-import numpy as np
-import ast
-arr=np.array(ast.literal_eval(input())).reshape(-1,3)
-print(arr)
-print(np.sum(arr[:,-1]))
+class Student:
+    def __init__(self):
+        self.a = input("Enter the student name: ")
+
+    def show(self):
+        print("This is non-parameterized constructor")
+        print("Welcome", self.a)
+
+s = Student()
+s.show()
